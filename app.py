@@ -12,9 +12,7 @@ from vega_datasets import data
  
 st.title('Streamlit App for IS445: ID7243')
 
-# TODO (Lab8): replace the HuggingFace URL below with the deployed
-# Streamlit Community Cloud URL once the app is deployed there.
-st.text("The URL for this app is: https://huggingface.co/spaces/jnaiman/is445_demo")
+st.text("The URL for this app is: https://is445demo-mj7izqyzhrhf7tsfyp4uoo.streamlit.app/")
 
 source = data.seattle_weather()
 
